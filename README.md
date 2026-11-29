@@ -12,6 +12,7 @@
   	<a href="#about-the-app">About the App</a> •
   	<a href="#supported-languages">Supported Languages</a> •
   	<a href="#app-releases">App Releases</a> •
+    <a href="DATA_ATTRIBUTIONS.md">Data Sources</a> •
   	<a href="#how-to-contribute">How to Contribute</a> •
   	<a href="#technical-support">Technical Support</a> •
   	<a href="#contact-information">Contact Information</a>
