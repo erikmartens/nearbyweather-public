@@ -88,5 +88,6 @@ Last updated: 2026-10-30
 ## 16. Ενημερώσεις Πολιτικής Απορρήτου
 Αυτή η Πολιτική Απορρήτου ενδέχεται να ενημερωθεί στο μέλλον. Οι αλλαγές θα αντικατοπτρίζονται στην Εφαρμογή και στα δημόσια νομικά έγγραφα.
 
-## 17. Επικοινωνία
-Για ερωτήσεις σχετικά με το απόρρητο, επικοινωνήστε με: [erikmartens.developer@gmail.com](mailto:erikmartens.developer@gmail.com)
+## Επικοινωνία
+
+Για ερωτήσεις, επικοινωνήστε με: [erikmartens.developer@gmail.com](mailto:erikmartens.developer@gmail.com)

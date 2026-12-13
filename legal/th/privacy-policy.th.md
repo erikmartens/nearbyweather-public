@@ -88,5 +88,6 @@ NearbyWeather ไม่ได้มุ่งเป้าไปที่เด็
 ## 16. การอัปเดตนโยบายความเป็นส่วนตัว
 นโยบายความเป็นส่วนตัวนี้อาจมีการปรับปรุงในอนาคต การเปลี่ยนแปลงจะปรากฏในแอปและในเอกสารทางกฎหมายสาธารณะ
 
-## 17. ติดต่อ
-หากมีคำถามเกี่ยวกับความเป็นส่วนตัว โปรดติดต่อ [erikmartens.developer@gmail.com](mailto:erikmartens.developer@gmail.com)
+## ติดต่อ
+
+หากมีคำถาม โปรดติดต่อ: [erikmartens.developer@gmail.com](mailto:erikmartens.developer@gmail.com)
