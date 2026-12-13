@@ -88,5 +88,6 @@ NearbyWeather غير موجه للأطفال ولا يقوم بجمع البيا
 ## 16. تحديثات سياسة الخصوصية
 قد يتم تحديث سياسة الخصوصية هذه في المستقبل. سوف تنعكس التغييرات في التطبيق وفي الوثائق القانونية العامة.
 
-## 17. الاتصال
-للأسئلة المتعلقة بالخصوصية، اتصل بـ: [erikmartens.developer@gmail.com](mailto:erikmartens.developer@gmail.com)
+## اتصل
+
+للأسئلة، اتصل بـ: [erikmartens.developer@gmail.com](mailto:erikmartens.developer@gmail.com)

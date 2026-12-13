@@ -38,10 +38,12 @@ Data-source credits and license links are available in [Additional Data Sources]
 
 ## About the App
 
+<!-- shared-description -->
 The historical public release described below provides weather information for
 bookmarked and nearby weather stations using OpenWeatherMap. The screenshots,
 language table and 2.2.1 notes describe that release; they are not a specification
 or availability announcement for the next version under development.
+<!-- /shared-description -->
 
 <p align="center">
 <img src="Resources/screenshots.PNG" alt="NearbyWeather Screenshots">
@@ -96,5 +98,9 @@ If you are having technical issues or want to raise a bug/issue with the app, th
 |:--|:--|
 | Discord | <a href="https://discord.gg/fxPgKzC"><img src="https://img.shields.io/discord/717413902689894411.svg?style=shield" alt="Discord: NearbyWeather by Erik Martens"/></a> |
 | Twitter | <a href="https://twitter.com/erik_m_martens"><img src="https://img.shields.io/badge/Twitter-@erik_m_martens-blue.svg" alt="Twitter: @erik_m_martens"/></a> |
-| Email | <a href="mailto:erikmartens.dev@icloud.com" title="erikmartens.dev@icloud.com"><img src="https://img.shields.io/badge/email-erikmartens.dev@icloud.com-green?logo=mail&style=flat&logoColor=white"></a> |
 
+<!-- shared-contact -->
+## Contact
+
+For questions, contact: [erikmartens.developer@gmail.com](mailto:erikmartens.developer@gmail.com)
+<!-- /shared-contact -->
