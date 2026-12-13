@@ -38,10 +38,12 @@ Data-source credits and license links are available in [Additional Data Sources]
 
 ## About the App
 
+<!-- shared-description -->
 The historical public release described below provides weather information for
 bookmarked and nearby weather stations using OpenWeatherMap. The screenshots,
 language table and 2.2.1 notes describe that release; they are not a specification
 or availability announcement for the next version under development.
+<!-- /shared-description -->
 
 <p align="center">
 <img src="Resources/screenshots.PNG" alt="NearbyWeather Screenshots">
