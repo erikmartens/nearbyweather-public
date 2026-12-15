@@ -1,6 +1,6 @@
 <!--
 GENERATED reviewed projection; do not edit. Human source remains authoritative.
-profile: emm-public-documentation; revision: agents-contract-v4.2.1
+profile: emm-public-documentation; revision: agents-contract-v4.4.0
 Source/projection checksums: .agents/contract.lock
 -->
 
