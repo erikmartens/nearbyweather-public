@@ -1,12 +1,12 @@
 <!--
 GENERATED reviewed projection; do not edit. Human source remains authoritative.
-profile: emm-public-documentation; revision: agents-contract-v4.4.0
+profile: emm-public-documentation; revision: agents-contract-v4.6.0
 Source/projection checksums: .agents/contract.lock
 -->
 
 ## Instruction Ownership
 
-- Shared behavior rules belong in canonical shared profiles, not project instructions; extend/consolidate before adding.
+- Shared behavior rules belong in canonical shared profiles, not project instructions; extend/consolidate before adding. Explicit review bans persist fleet-wide. Check the full change for equivalent uses, coordinating released API migrations.
 - Default no local rules. Only unique project/subtree constraints qualify: record uniqueness; names/paths/examples do not establish it. Never duplicate/override shared rules, including enrollment/revisits.
 - Uncertain ownership: present scope/evidence for user decision; never invent local exceptions.
 
